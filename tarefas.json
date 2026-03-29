@@ -1,14 +1,10 @@
 [
     {
-        "nome": "trabalhar",
+        "nome": "Meditate for 10 minutes",
         "status": "concluida"
     },
     {
-        "nome": "academia de tarde",
-        "status": "concluida"
-    },
-    {
-        "nome": "estudar",
-        "status": "concluida"
+        "nome": "Check email",
+        "status": "pendente"
     }
 ]
